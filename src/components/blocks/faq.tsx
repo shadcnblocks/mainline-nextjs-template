@@ -10,52 +10,52 @@ import { cn } from "@/lib/utils";
 
 const categories = [
   {
-    title: "Support",
+    title: "Installation",
     questions: [
       {
-        question: "How do I update my account without breaking my laptop?",
+        question: "Do I need a developer?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "You only need access to your website code or custom-code settings. Paste the script before the closing body tag.",
       },
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "How do I install the widget?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Create a website in the support dashboard, copy its install script, and paste it into your site.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "Can I use it on multiple websites?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Yes. Each website gets its own widget script and inbox.",
       },
     ],
   },
   {
-    title: "Your account",
+    title: "Conversations",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Is this an AI chatbot?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "No. Visitors send messages to your inbox, and you or your team respond directly.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "What happens when I am offline?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Visitors can leave a message and it remains in your inbox until you reply.",
       },
     ],
   },
   {
-    title: "Other questions",
+    title: "Account",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Does it require a subscription?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "No. Live chat is free to install and use.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "Do I need a password?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "No. MirrorExport sends a secure sign-in link to your email address.",
       },
     ],
   },

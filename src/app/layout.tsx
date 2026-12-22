@@ -63,29 +63,20 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Mainline - Modern Next.js Template",
-    template: "%s | Mainline",
+    default: "Free Live Chat for Your Website | MirrorExport",
+    template: "%s | MirrorExport",
   },
-  description:
-    "A modern Next.js template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
+  description: "Add free live chat to your website with one line of code.",
   keywords: [
-    "Next.js",
-    "nextjs template",
-    "nextjs theme",
-    "nextjs starter",
-    "shadcn template",
-    "shadcn theme",
-    "shadcn starter",
-    "tailwind template",
-    "tailwind theme",
-    "tailwind starter",
-    "mdx template",
-    "mdx theme",
-    "mdx starter",
+    "free live chat",
+    "website chat widget",
+    "support inbox",
+    "offline messages",
+    "website support chat",
   ],
-  authors: [{ name: "shadcnblocks.com" }],
-  creator: "shadcnblocks.com",
-  publisher: "shadcnblocks.com",
+  authors: [{ name: "MirrorExport" }],
+  creator: "MirrorExport",
+  publisher: "MirrorExport",
   robots: {
     index: true,
     follow: true,
@@ -102,24 +93,22 @@ export const metadata: Metadata = {
     shortcut: [{ url: "/favicon/favicon.ico" }],
   },
   openGraph: {
-    title: "Mainline - Modern Next.js Template",
-    description:
-      "A modern Next.js template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
-    siteName: "Mainline",
+    title: "Free Live Chat for Your Website | MirrorExport",
+    description: "Add free live chat to your website with one line of code.",
+    siteName: "MirrorExport",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Mainline - Modern Next.js Template",
+        alt: "MirrorExport",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mainline - Modern Next.js Template",
-    description:
-      "A modern Next.js template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
+    title: "Free Live Chat for Your Website | MirrorExport",
+    description: "Add free live chat to your website with one line of code.",
     images: ["/og-image.jpg"],
     creator: "@ausrobdev",
   },
