@@ -9,51 +9,50 @@ import {
 } from "lucide-react";
 
 import { DashedLine } from "@/components/dashed-line";
+import SupportWidget from "@/components/support-preview/SupportWidget";
 import { Button } from "@/components/ui/button";
 
 const features = [
   {
-    title: "Tailored workflows",
-    description: "Track progress across custom issue flows for your team.",
+    title: "One simple inbox",
+    description: "See every visitor conversation in one place.",
     icon: CircleDot,
   },
   {
-    title: "Cross-team projects",
-    description: "Collaborate across teams and departments.",
+    title: "One-line install",
+    description: "Paste a single script into your website and publish.",
     icon: Blend,
   },
   {
-    title: "Milestones",
-    description: "Break projects down into concrete phases.",
+    title: "Offline messages",
+    description: "Visitors can leave a message when you are away.",
     icon: Diamond,
   },
   {
-    title: "Progress insights",
-    description: "Track scope, velocity, and progress over time.",
+    title: "Free to start",
+    description: "No subscription or credit card required.",
     icon: ChartNoAxesColumn,
   },
 ];
 
 export const Hero = () => {
   return (
-    <section className="py-28 lg:py-32 lg:pt-44">
+    <section id="add-to-site" className="py-28 lg:py-32 lg:pt-44">
       <div className="container flex flex-col justify-between gap-8 md:gap-14 lg:flex-row lg:gap-20">
         {/* Left side - Main content */}
         <div className="flex-1">
           <h1 className="text-foreground max-w-160 text-3xl tracking-tight md:text-4xl lg:text-5xl xl:whitespace-nowrap">
-            Mainline Next.js template
+            Answer visitors before they leave.
           </h1>
 
           <p className="text-muted-foreground text-1xl mt-5 md:text-3xl">
-            Mainline is an open-source website template built with shadcn/ui,
-            Tailwind 4 & Next.js
+            Turn questions into conversations. Add live chat with one line of
+            code and manage every message from one simple inbox.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 lg:flex-nowrap">
             <Button asChild>
-              <a href="https://github.com/shadcnblocks/mainline-nextjs-template">
-                Get template
-              </a>
+              <a href="/support">Add chat to your site</a>
             </Button>
             <Button
               variant="outline"
@@ -61,14 +60,21 @@ export const Hero = () => {
               asChild
             >
               <a
-                href="https://shadcnblocks.com"
+                href="#how-it-works"
                 className="max-w-56 truncate text-start md:max-w-none"
               >
-                Built by shadcnblocks.com
+                See how it works
                 <ArrowRight className="stroke-3" />
               </a>
             </Button>
           </div>
+          <p className="text-muted-foreground mt-4 text-sm">
+            <span>No credit card needed</span>
+            <span className="mx-2" aria-hidden="true">
+              ·
+            </span>
+            <span>Secure email sign-in</span>
+          </p>
         </div>
 
         {/* Right side - Features */}
@@ -100,14 +106,18 @@ export const Hero = () => {
         </div>
       </div>
 
-      <div className="mt-12 max-lg:ml-6 max-lg:h-[550px] max-lg:overflow-hidden md:mt-20 lg:container lg:mt-24">
-        <div className="relative h-[793px] w-full">
+      <div className="container mt-12 md:mt-16 lg:mt-20">
+        <div className="relative mx-auto h-[640px] max-w-5xl overflow-hidden rounded-2xl shadow-lg sm:h-[660px] lg:h-[680px]">
           <Image
             src="/hero.webp"
-            alt="hero"
+            alt="People using a website on a laptop"
             fill
-            className="rounded-2xl object-cover object-left-top shadow-lg max-lg:rounded-tr-none"
+            className="object-cover object-center"
           />
+          <div className="absolute inset-0 bg-black/5" />
+          <div className="hero-support-preview absolute right-4 bottom-4 h-[calc(100%-2rem)] max-h-[600px] w-[min(320px,calc(100%-2rem))] sm:right-7 sm:bottom-7 sm:h-[calc(100%-3.5rem)]">
+            <SupportWidget preview />
+          </div>
         </div>
       </div>
     </section>

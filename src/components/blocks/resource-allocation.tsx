@@ -6,9 +6,8 @@ import { cn } from "@/lib/utils";
 
 const topItems = [
   {
-    title: "Reusable issue templates.",
-    description:
-      "Draft lightning-fast documents with our Smart Instructions and Templates.",
+    title: "Add your website.",
+    description: "Create a free account and register your website.",
     images: [
       {
         src: "/resource-allocation/templates.webp",
@@ -22,8 +21,8 @@ const topItems = [
     fade: [""],
   },
   {
-    title: "Simplify your stack.",
-    description: "No more Confluence, SharePoint, or Microsoft Word.",
+    title: "Copy your install script.",
+    description: "Each website receives its own widget script.",
     images: [
       { src: "/logos/jira.svg", alt: "Jira logo", width: 48, height: 48 },
       { src: "/logos/excel.svg", alt: "Excel logo", width: 48, height: 48 },
@@ -62,9 +61,8 @@ const topItems = [
 
 const bottomItems = [
   {
-    title: "Graveyard it.",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.",
+    title: "Paste one line.",
+    description: "Add the script before the closing body tag.",
     images: [
       {
         src: "/resource-allocation/graveyard.webp",
@@ -78,9 +76,8 @@ const bottomItems = [
     fade: ["bottom"],
   },
   {
-    title: "Task discussions.",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+    title: "Publish your page.",
+    description: "The chat widget becomes available to visitors.",
     images: [
       {
         src: "/resource-allocation/discussions.webp",
@@ -94,9 +91,8 @@ const bottomItems = [
     fade: [""],
   },
   {
-    title: "Notifications.",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+    title: "Reply from the inbox.",
+    description: "Visitors can send questions and receive real replies.",
     images: [
       {
         src: "/resource-allocation/notifications.webp",
@@ -114,12 +110,12 @@ const bottomItems = [
 export const ResourceAllocation = () => {
   return (
     <section
-      id="resource-allocation"
+      id="how-it-works"
       className="overflow-hidden pb-28 lg:pb-32"
     >
       <div className="">
         <h2 className="container text-center text-3xl tracking-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-          Mainline your resource allocation and execution
+          Live chat in three simple steps.
         </h2>
 
         <div className="mt-8 md:mt-12 lg:mt-20">
